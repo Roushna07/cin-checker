@@ -1,0 +1,6 @@
+{
+  "name": "CIN Checker",
+  "description": "Validate and decode Indian 21-character Corporate Identification Numbers (CIN) with detailed format diagnostics, component breakdowns, and validation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
